@@ -1,0 +1,31 @@
+═══════════════════════════════════════════════════════════════
+  QuantumLeap Trader - Guía de Inicio
+═══════════════════════════════════════════════════════════════
+
+EJECUTAR:
+Doble clic en EJECUTAR.bat
+
+USO BÁSICO:
+1. Backtesting (validar primero)
+2. Análisis Completo (operar)
+3. Journal (estadísticas)
+
+CARACTERÍSTICAS:
+• 4 modelos ML (ensemble)
+• Multi-timeframe (1h, 4h, 1d, 1w)
+• 30+ indicadores técnicos
+• Gestión de riesgo automática
+• Plan de trading completo
+
+REGLAS:
+1. Siempre usa stop-loss
+2. Máximo 2% riesgo por trade
+3. Haz backtesting primero
+4. Sigue el plan
+
+ADVERTENCIA:
+Alto riesgo. Solo dinero que puedas perder.
+No es asesoramiento financiero.
+
+═══════════════════════════════════════════════════════════════
+

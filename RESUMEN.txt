@@ -1,0 +1,67 @@
+═══════════════════════════════════════════════════════════════
+  QuantumLeap Trader - Resumen del Proyecto
+═══════════════════════════════════════════════════════════════
+
+✅ PROYECTO LIMPIO Y ORGANIZADO
+
+Archivos raíz: 8
+Módulos: 12
+Estado: Funcional
+
+═══════════════════════════════════════════════════════════════
+
+📂 ESTRUCTURA
+──────────────────────────────────────────────────────────────
+
+EJECUTAR.bat       - Script de ejecución
+app.py             - Aplicación principal
+requirements.txt   - Dependencias
+README.md          - Documentación
+INICIO.txt         - Guía rápida
+LICENSE            - Licencia MIT
+
+modules/
+├── data_loader.py
+├── technical_analysis.py
+├── model_builder.py
+├── trading_logic.py
+├── risk_management.py
+├── advanced_indicators.py
+├── ensemble_models.py
+├── multi_timeframe.py
+├── backtesting.py
+├── alerts.py
+├── news_sentiment.py
+└── trade_journal.py
+
+═══════════════════════════════════════════════════════════════
+
+🚀 USO
+──────────────────────────────────────────────────────────────
+
+Doble clic en EJECUTAR.bat
+
+Listo.
+
+═══════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS
+──────────────────────────────────────────────────────────────
+
+• Análisis técnico completo
+• Predicciones con ML
+• Gestión de riesgo
+• Multi-timeframe
+• Backtesting
+• Trade journal
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  ADVERTENCIA
+──────────────────────────────────────────────────────────────
+
+Alto riesgo. Solo dinero que puedas perder.
+No es asesoramiento financiero.
+
+═══════════════════════════════════════════════════════════════
+
